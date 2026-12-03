@@ -1,0 +1,28 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+temp/
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
